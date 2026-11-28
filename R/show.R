@@ -61,7 +61,7 @@ setMethod(f = show, signature = 'tool', definition = \(object) {
   minute <- sprintf(
     fmt = '\u23f0%s %s', 
     x@minute |> 
-      cmod(e2 = consec::minute, n = 3L) |>
+      cmod(e2 = consec:::minute, n = 3L) |>
       col_br_magenta() |> 
       style_bold(),
     (names(x@minute) %||% '') |> bg_br_yellow()
