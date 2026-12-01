@@ -2,7 +2,7 @@ Package: sousChef.tool
 Type: Package
 Title: sousChef.tool
 Version: 0.1.0
-Date: 2026-11-28
+Date: 2026-12-01
 Description: The S4 objects 'tool' for package 'sousChef'. 
 Authors@R: c(person(given = "Tingting", family = "Zhan", role = c("aut", "cre"), email = "tingtingzhan@gmail.com"))
 Language: en-US
@@ -14,5 +14,5 @@ Remotes:
   tingtingzhan/consec,
   tingtingzhan/sousChef.utils
 Suggests: generics
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
 Config/roxygen2/markdown: TRUE
