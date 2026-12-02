@@ -2,14 +2,14 @@ Package: sousChef.tool
 Type: Package
 Title: sousChef.tool
 Version: 0.1.0
-Date: 2026-12-01
+Date: 2026-12-02
 Description: The S4 objects 'tool' for package 'sousChef'. 
 Authors@R: c(person(given = "Tingting", family = "Zhan", role = c("aut", "cre"), email = "tingtingzhan@gmail.com"))
 Language: en-US
 Encoding: UTF-8
 License: GPL-2
 Depends: R (>= 4.6)
-Imports: methods, cli (== 3.6.6), consec, sousChef.utils
+Imports: methods, cli, consec, sousChef.utils
 Remotes:
   tingtingzhan/consec,
   tingtingzhan/sousChef.utils
