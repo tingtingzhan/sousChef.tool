@@ -210,6 +210,23 @@ JoyoungCJA9U_filling <- \(
 }
 
 
+#' @rdname tool-class
+#' @export
+Staub_ovalSeaBass_stewedFish <- \(...) {
+  Staub_ovalSeaBass(
+    name2 = KSEG950ESS(),
+    program = 'Ultra-Low',
+    ...,
+    treatment = c(
+      'Start with High heat, countertop stove',
+      'Put palm on the lid',  
+      'Turn down heat when the lid is too hot to touch'
+    ),
+    cooling = c('Leave covered on the stove, for 3min')
+  )  
+}
+
+
 
 #' @rdname tool-class
 #' @export

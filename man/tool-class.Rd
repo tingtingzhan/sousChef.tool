@@ -26,6 +26,7 @@
 \alias{JoyoungDJ13U_cornjuice}
 \alias{JoyoungCJA9U}
 \alias{JoyoungCJA9U_filling}
+\alias{Staub_ovalSeaBass_stewedFish}
 \alias{nutribullet20}
 \alias{nutribullet24}
 \alias{Stanley20}
@@ -110,6 +111,8 @@ JoyoungCJA9U_filling(
     "disassemble machine as early as possible; sugar syrup may stick"),
   ...
 )
+
+Staub_ovalSeaBass_stewedFish(...)
 
 nutribullet20(...)
 
