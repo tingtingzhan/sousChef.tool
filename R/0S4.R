@@ -11,7 +11,7 @@
 #' 
 #' @description ..
 #' 
-#' @param treatment,program,waterEvap,operation,cooling,... see **Slots**
+#' @param treatment,program,fahrenheit,waterEvap,operation,cooling,... see **Slots**
 #' 
 #' @slot name \link[cli]{ansi_string} or \link[base]{character} scalar, brand and name of kitchen tool
 #' 
