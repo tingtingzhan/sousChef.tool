@@ -62,6 +62,7 @@ setMethod(f = show, signature = 'tool', definition = \(object) {
     fmt = '\u23f0%s %s', 
     x@minute |> 
       cmod(e2 = consec:::minute, n = 3L) |>
+      format() |>
       col_br_magenta() |> 
       style_bold(),
     (names(x@minute) %||% '') |> bg_br_yellow()
